@@ -23,41 +23,13 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 ```
-<!DOCTYPE html>
-<html>
-<body>
-  <canvas id="c" width="400" height="400"></canvas>
 
-  <script>
-    const ctx = c.getContext("2d");
-
-    function circle(x, y, r, color, outline) {
-      ctx.beginPath();
-      ctx.arc(x, y, r, 0, Math.PI * 2);
-      ctx.fillStyle = color;
-      ctx.fill();
-      if (outline) ctx.stroke();
-    }
-
-    circle(200, 200, 100, "yellow", true); // Face
-    circle(165, 170, 10, "black");         // Left eye
-    circle(235, 170, 10, "black");         // Right eye
-
-    // Smile
-    ctx.beginPath();
-    ctx.arc(200, 200, 60, 0.2 * Math.PI, 0.8 * Math.PI);
-    ctx.strokeStyle = "red";
-    ctx.lineWidth = 5;
-    ctx.stroke();
-  </script>
-</body>
-</html> 
 ```
                                                                   
                                                                   
                                                                 
  ## OUTPUT
-<img width="1024" height="829" alt="image" src="https://github.com/user-attachments/assets/2c826c2d-79b7-44f6-9820-e3e419756325" />
+
                                                       
                                                                 
                                                                 
